@@ -8,7 +8,7 @@ Building secure software for **psychological assessment**, **research workflows*
 
 <p>
   <a href="https://psicometrik.com/es/about"><img src="https://img.shields.io/badge/Website-PSICOMETRIK-4F46E5?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"></a>
-  <a href="https://www.linkedin.com/in/dar%C3%ADo-a-p%C3%A9rez-gonz%C3%A1lez-016875187"><img src="https://img.shields.io/badge/LinkedIn-Dar%C3%ADo%20P%C3%A9rez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/dario-alejandro-perez-gonzalez-016875187"><img src="https://img.shields.io/badge/LinkedIn-Dar%C3%ADo%20P%C3%A9rez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 <p>
@@ -116,7 +116,7 @@ My work is guided by a simple idea: software for psychology and mental health sh
 ## Connect
 
 - **Website:** [psicometrik.com](https://psicometrik.com/es/about)
-- **LinkedIn:** [Darío Pérez](https://www.linkedin.com/in/dar%C3%ADo-a-p%C3%A9rez-gonz%C3%A1lez-016875187)
+- **LinkedIn:** [Darío Pérez](https://www.linkedin.com/in/dario-alejandro-perez-gonzalez-016875187)
 
 ---
 
